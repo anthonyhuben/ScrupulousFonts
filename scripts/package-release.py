@@ -68,6 +68,7 @@ def add_fonts(archive, family, variable):
 
 def add_sources(archive, family):
     ufo_dir = ROOT / "fonts" / "ufo"
+    packaged_ufos = set()
     for stem in source_stems(family):
         for extension in ("glyphs", "fea"):
             path = ROOT / "sources" / f"{stem}.{extension}"
@@ -77,12 +78,15 @@ def add_sources(archive, family):
         designspace = ufo_dir / f"{stem}.designspace"
         archive.write(designspace, f"{family}/sources/ufo/{designspace.name}")
         masters = DesignSpaceDocument.fromfile(designspace).sources
-        if len(masters) != 2:
-            raise ValueError(f"{designspace.name} must reference two UFO masters")
+        if len({master.path for master in masters if master.layerName is None}) < 2:
+            raise ValueError(f"{designspace.name} must reference at least two full UFO masters")
         for master in masters:
             ufo = Path(master.path)
+            if ufo in packaged_ufos:
+                continue
             if not (ufo / "metainfo.plist").is_file():
                 raise ValueError(f"{designspace.name} is missing master {ufo.name}")
+            packaged_ufos.add(ufo)
             for path in sorted(ufo.rglob("*")):
                 if path.is_file():
                     archive.write(path, f"{family}/sources/ufo/{path.relative_to(ufo_dir).as_posix()}")
