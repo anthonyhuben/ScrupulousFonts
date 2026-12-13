@@ -10,13 +10,7 @@ See the reading sample, weight range, OpenType examples, and complete character 
 
 The upright and italic variable fonts each have a continuous `wght` axis from 400 (Regular or Italic) to 700 (Bold or Bold Italic). Choose the upright or italic face by style.
 
-| Format | Upright | Italic |
-| --- | --- | --- |
-| Variable WOFF2 | [Upright](../../fonts/variable/woff2/Scrupulous-Novel-VariableFont.woff2) | [Italic](../../fonts/variable/woff2/Scrupulous-Novel-Italic-VariableFont.woff2) |
-| Variable OpenType (CFF2) | [Upright](../../fonts/variable/otf/Scrupulous-Novel-VariableFont.otf) | [Italic](../../fonts/variable/otf/Scrupulous-Novel-Italic-VariableFont.otf) |
-| Variable TrueType | [Upright](../../fonts/variable/ttf/Scrupulous-Novel-VariableFont.ttf) | [Italic](../../fonts/variable/ttf/Scrupulous-Novel-Italic-VariableFont.ttf) |
-
-The [variable OpenType collection](../../fonts/variable/otc/Scrupulous-Novel-VariableFont.otc) bundles both faces.
+[Download Scrupulous-Novel](https://github.com/anthonyhuben/ScrupulousFonts/releases/latest/download/Scrupulous-Novel.zip) for static and variable OTF, TTF, WOFF2, and OpenType collections, plus editable sources. The variable collection contains the upright and italic faces.
 
 ## Use the variable web fonts
 

@@ -6,13 +6,7 @@ Scrupulous-Academic is a serif family based on Tinos, designed by Steve Matteson
 
 The upright and italic variable fonts each have a continuous `wght` axis from 400 to 700. The upright endpoints are Regular and Bold. The italic endpoints are Italic and Bold Italic. The default zero has a rising slash, as do the superscript and subscript zeros.
 
-| Format | Upright | Italic |
-| --- | --- | --- |
-| Variable WOFF2 | [Upright](../../fonts/variable/woff2/Scrupulous-Academic-VariableFont.woff2) | [Italic](../../fonts/variable/woff2/Scrupulous-Academic-Italic-VariableFont.woff2) |
-| Variable OpenType (CFF2) | [Upright](../../fonts/variable/otf/Scrupulous-Academic-VariableFont.otf) | [Italic](../../fonts/variable/otf/Scrupulous-Academic-Italic-VariableFont.otf) |
-| Variable TrueType | [Upright](../../fonts/variable/ttf/Scrupulous-Academic-VariableFont.ttf) | [Italic](../../fonts/variable/ttf/Scrupulous-Academic-Italic-VariableFont.ttf) |
-
-The [variable OpenType collection](../../fonts/variable/otc/Scrupulous-Academic-VariableFont.otc) bundles both faces.
+[Download Scrupulous-Academic](https://github.com/anthonyhuben/ScrupulousFonts/releases/latest/download/Scrupulous-Academic.zip) for static and variable OTF, TTF, WOFF2, and OpenType collections, plus editable sources. The variable collection contains the upright and italic faces.
 
 ## Use the variable web fonts
 

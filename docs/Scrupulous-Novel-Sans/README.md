@@ -12,13 +12,7 @@ The specimen shows upright and italic reading samples, four weights, OpenType fe
 
 The upright and italic variable fonts each cover weights 400 to 700.
 
-| Format | Upright | Italic |
-| --- | --- | --- |
-| Variable WOFF2 | [Upright](../../fonts/variable/woff2/Scrupulous-Novel-Sans-VariableFont.woff2) | [Italic](../../fonts/variable/woff2/Scrupulous-Novel-Sans-Italic-VariableFont.woff2) |
-| Variable OpenType (CFF2) | [Upright](../../fonts/variable/otf/Scrupulous-Novel-Sans-VariableFont.otf) | [Italic](../../fonts/variable/otf/Scrupulous-Novel-Sans-Italic-VariableFont.otf) |
-| Variable TrueType | [Upright](../../fonts/variable/ttf/Scrupulous-Novel-Sans-VariableFont.ttf) | [Italic](../../fonts/variable/ttf/Scrupulous-Novel-Sans-Italic-VariableFont.ttf) |
-
-The [variable OpenType collection](../../fonts/variable/otc/Scrupulous-Novel-Sans-VariableFont.otc) bundles both faces.
+[Download Scrupulous-Novel-Sans](https://github.com/anthonyhuben/ScrupulousFonts/releases/latest/download/Scrupulous-Novel-Sans.zip) for static and variable OTF, TTF, WOFF2, and OpenType collections, plus editable sources. The variable collection contains the upright and italic faces.
 
 ## Sources and builds
 

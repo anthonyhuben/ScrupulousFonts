@@ -1,0 +1,83 @@
+name: Font release
+
+on:
+  push:
+    tags:
+      - 'v[0-9]*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release tag to build
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: font-release-${{ inputs.tag || github.ref_name }}
+
+env:
+  RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+
+jobs:
+  package:
+    name: Package ${{ matrix.family }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [screenplay, screenplay-sans, novel, novel-sans, academic, academic-sans]
+
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/tags/${{ inputs.tag || github.ref_name }}
+          persist-credentials: false
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Build all formats for the family
+        env:
+          FAMILY: ${{ matrix.family }}
+        run: |
+          python -m pip install -r requirements.txt
+          python scripts/package-release.py --family "$FAMILY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fonts-${{ matrix.family }}
+          path: dist/*.zip
+          if-no-files-found: error
+
+  publish:
+    needs: package
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fonts-*
+          path: release
+          merge-multiple: true
+
+      - name: Assemble and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir bundle
+          for archive in release/*.zip; do
+            unzip -q "$archive" -d bundle
+          done
+          (cd bundle && zip -q -r ../release/ScrupulousFonts.zip .)
+          cd release
+          sha256sum -- *.zip > SHA256SUMS
+          gh release create "$RELEASE_TAG" --verify-tag --title "ScrupulousFonts $RELEASE_TAG" \
+            --notes 'Download a family ZIP or the complete collection. Each family includes static and variable OTF, TTF, WOFF2, and OTC fonts, editable sources, and the SIL Open Font License.' \
+            -- *.zip SHA256SUMS

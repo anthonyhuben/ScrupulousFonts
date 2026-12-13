@@ -21,9 +21,13 @@ Scrupulous-Academic-Sans is the proportional sans companion to Scrupulous-Academ
 
 The families are distributed under the SIL Open Font License 1.1. [License and copyright notices](OFL.txt)
 
+## Download the fonts
+
+[Download all six families](https://github.com/anthonyhuben/ScrupulousFonts/releases/latest/download/ScrupulousFonts.zip) or pick an individual family on the [latest release page](https://github.com/anthonyhuben/ScrupulousFonts/releases/latest). Each family ZIP includes static and variable OTF, TTF, WOFF2, and OpenType collections, plus editable Glyphs, UFO, and Designspace sources and the SIL Open Font License.
+
 ## Build the fonts
 
-The repository includes the generated variable fonts in `fonts/variable/`. Use the build commands below to generate static fonts and UFO masters on demand.
+The build commands write variable fonts to `fonts/variable/`, static fonts to the matching format folders under `fonts/`, and UFO masters and Designspace files to `fonts/ufo/`.
 
 From this directory, set up the shared build environment with Python 3.11 or later.
 
@@ -40,7 +44,7 @@ python -m pip install -r requirements.txt
 | `python scripts/build-static-ttf.py` | Unhinted TrueType fonts in `fonts/ttf/` and WOFF2 fonts in `fonts/woff2/` |
 | `python scripts/build-ufo.py` | UFO 3 masters and Designspace files in `fonts/ufo/` |
 
-Each command builds Scrupulous-Screenplay and Scrupulous-Screenplay-Sans by default. Pass `--family screenplay` or `--family screenplay-sans` to build a single family. The variable and UFO commands also accept `--family novel`, `--family novel-sans`, `--family academic`, and `--family academic-sans`.
+Each command builds Scrupulous-Screenplay and Scrupulous-Screenplay-Sans by default. Pass `--family screenplay`, `--family screenplay-sans`, `--family novel`, `--family novel-sans`, `--family academic`, or `--family academic-sans` to build a single family.
 
 Edit the Glyphs sources in [sources/](sources/). Each Designspace file opens alongside its corresponding UFO masters. Each Novel, Novel Sans, Academic, and Academic Sans Designspace contains the two weight masters for one variable face.
 

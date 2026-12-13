@@ -10,10 +10,7 @@ Scrupulous-Screenplay-Sans is distributed under the SIL Open Font License (OFL) 
 
 All variable fonts support continuous weights from 400 (Regular) to 700 (Bold).
 
-- Variable WOFF2 ([upright](../../fonts/variable/woff2/Scrupulous-Screenplay-Sans-VariableFont.woff2), [italic](../../fonts/variable/woff2/Scrupulous-Screenplay-Sans-Italic-VariableFont.woff2))
-- Variable OpenType (CFF2) ([upright](../../fonts/variable/otf/Scrupulous-Screenplay-Sans-VariableFont.otf), [italic](../../fonts/variable/otf/Scrupulous-Screenplay-Sans-Italic-VariableFont.otf))
-- [Variable OpenType Collection (CFF2)](../../fonts/variable/otc/Scrupulous-Screenplay-Sans-VariableFont.otc) bundles the upright and italic faces.
-- Variable TrueType ([upright](../../fonts/variable/ttf/Scrupulous-Screenplay-Sans-VariableFont.ttf), [italic](../../fonts/variable/ttf/Scrupulous-Screenplay-Sans-Italic-VariableFont.ttf))
+[Download Scrupulous-Screenplay-Sans](https://github.com/anthonyhuben/ScrupulousFonts/releases/latest/download/Scrupulous-Screenplay-Sans.zip) for static and variable OTF, TTF, WOFF2, and OpenType collections, plus editable sources. The variable collection contains the upright and italic faces.
 
 To generate static OpenType, TrueType, and WOFF2 files, run the static build scripts with `--family screenplay-sans`. [Shared build instructions](../../README.md#build-the-fonts)
 

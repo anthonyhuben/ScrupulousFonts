@@ -12,13 +12,7 @@ The upright and italic masters balance cap stems, the bowls of `g`, and the thin
 
 The upright and italic faces each have a continuous `wght` axis from 400 to 700.
 
-| Format | Upright | Italic |
-| --- | --- | --- |
-| Variable WOFF2 | [Upright](../../fonts/variable/woff2/Scrupulous-Academic-Sans-VariableFont.woff2) | [Italic](../../fonts/variable/woff2/Scrupulous-Academic-Sans-Italic-VariableFont.woff2) |
-| Variable OpenType (CFF2) | [Upright](../../fonts/variable/otf/Scrupulous-Academic-Sans-VariableFont.otf) | [Italic](../../fonts/variable/otf/Scrupulous-Academic-Sans-Italic-VariableFont.otf) |
-| Variable TrueType | [Upright](../../fonts/variable/ttf/Scrupulous-Academic-Sans-VariableFont.ttf) | [Italic](../../fonts/variable/ttf/Scrupulous-Academic-Sans-Italic-VariableFont.ttf) |
-
-The [variable OpenType collection](../../fonts/variable/otc/Scrupulous-Academic-Sans-VariableFont.otc) bundles both faces.
+[Download Scrupulous-Academic-Sans](https://github.com/anthonyhuben/ScrupulousFonts/releases/latest/download/Scrupulous-Academic-Sans.zip) for static and variable OTF, TTF, WOFF2, and OpenType collections, plus editable sources. The variable collection contains the upright and italic faces.
 
 ## Sources and builds
 

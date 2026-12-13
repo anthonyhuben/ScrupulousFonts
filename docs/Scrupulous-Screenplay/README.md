@@ -18,10 +18,7 @@ See the screenplay sample, four styles, and multilingual samples in the [type sp
 
 All variable fonts support continuous weights from 400 (Regular) to 700 (Bold).
 
-- Variable WOFF2 ([upright](../../fonts/variable/woff2/Scrupulous-Screenplay-VariableFont.woff2), [italic](../../fonts/variable/woff2/Scrupulous-Screenplay-Italic-VariableFont.woff2))
-- Variable OpenType (CFF2) ([upright](../../fonts/variable/otf/Scrupulous-Screenplay-VariableFont.otf), [italic](../../fonts/variable/otf/Scrupulous-Screenplay-Italic-VariableFont.otf))
-- [Variable OpenType Collection (CFF2)](../../fonts/variable/otc/Scrupulous-Screenplay-VariableFont.otc) bundles the upright and italic faces.
-- Variable TrueType ([upright](../../fonts/variable/ttf/Scrupulous-Screenplay-VariableFont.ttf), [italic](../../fonts/variable/ttf/Scrupulous-Screenplay-Italic-VariableFont.ttf))
+[Download Scrupulous-Screenplay](https://github.com/anthonyhuben/ScrupulousFonts/releases/latest/download/Scrupulous-Screenplay.zip) for static and variable OTF, TTF, WOFF2, and OpenType collections, plus editable sources. The variable collection contains the upright and italic faces.
 
 To generate static OpenType, TrueType, and WOFF2 files, run the static build scripts with `--family screenplay`. [Shared build instructions](../../README.md#build-the-fonts)
 
