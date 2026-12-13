@@ -16,7 +16,7 @@ Scrupulous-Academic-Sans is the proportional sans companion to Scrupulous-Academ
 | Scrupulous-Screenplay-Sans | [Fonts and design notes](docs/Scrupulous-Screenplay-Sans/README.md) | [SVG](Scrupulous-Screenplay-Sans-Specimen.svg) |
 | Scrupulous-Novel | [Fonts and design notes](docs/Scrupulous-Novel/README.md) | [SVG](Scrupulous-Novel-Specimen.svg) |
 | Scrupulous-Novel-Sans | [Fonts and design notes](docs/Scrupulous-Novel-Sans/README.md) | [SVG](Scrupulous-Novel-Sans-Specimen.svg) |
-| Scrupulous-Academic | [Fonts and design notes](docs/Scrupulous-Academic/README.md) | |
+| Scrupulous-Academic | [Fonts and design notes](docs/Scrupulous-Academic/README.md) | [SVG](Scrupulous-Academic-Specimen.svg) |
 | Scrupulous-Academic-Sans | [Fonts and design notes](docs/Scrupulous-Academic-Sans/README.md) | [SVG](Scrupulous-Academic-Sans-Specimen.svg) |
 
 The families are distributed under the SIL Open Font License 1.1. [License and copyright notices](OFL.txt)

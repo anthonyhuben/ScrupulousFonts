@@ -1,6 +1,6 @@
 # Scrupulous-Academic
 
-Scrupulous-Academic is a serif family based on Tinos, designed by Steve Matteson. It retains the reference advances and covers Latin, Cyrillic, Greek, and Hebrew. The family is distributed under the SIL Open Font License version 1.1. [License and copyright notices](../../OFL.txt) · [Tinos project](https://github.com/googlefonts/tinos)
+Scrupulous-Academic is a serif family based on Tinos, designed by Steve Matteson. It retains the reference advances and covers Latin, Cyrillic, Greek, and Hebrew. The family is distributed under the SIL Open Font License version 1.1. [License and copyright notices](../../OFL.txt) · [Tinos project](https://github.com/googlefonts/tinos) · [Type specimen](../../Scrupulous-Academic-Specimen.svg)
 
 ## Fonts
 
