@@ -1,0 +1,167 @@
+# Academic Hebrew mark attachment at wght 400 and 700.
+
+markClass rafe <anchor 0 1260> @Anchor54__Anchor54;
+markClass uniFB1E <anchor 0 (wght=400:1460 wght=700:1440)> @Anchor54__Anchor54;
+
+lookup MarkToBase53 {
+    lookupflag RightToLeft;
+    pos base [uni25CC het finalmem mem ayin finaltsadi tav finalmemwide tavwide memdagesh tavdagesh] <anchor 1020 1330> mark @Anchor54__Anchor54;
+    pos base [alef alefwide alefpatah alefqamats alefmapiq] <anchor (wght=400:1020 wght=700:1120) 1330> mark @Anchor54__Anchor54;
+    pos base [bet betdagesh] <anchor 700 1330> mark @Anchor54__Anchor54;
+    pos base [gimel vav yod nun gimeldagesh vavdagesh yoddagesh nundagesh] <anchor 470 1330> mark @Anchor54__Anchor54;
+    pos base [dalet finalkaf kaf daletwide kafwide daletdagesh finalkafdagesh kafdagesh finalkafqamats finalkafsheva] <anchor 800 1330> mark @Anchor54__Anchor54;
+    pos base [he samekh hewide hedagesh samekhdagesh] <anchor 980 1330> mark @Anchor54__Anchor54;
+    pos base [zayin zayindagesh vavholam] <anchor 560 1330> mark @Anchor54__Anchor54;
+    pos base [tet tetdagesh] <anchor 1060 1330> mark @Anchor54__Anchor54;
+    pos base lamed <anchor 778 1330> mark @Anchor54__Anchor54;
+    pos base finalnun <anchor 420 1330> mark @Anchor54__Anchor54;
+    pos base [finalpe pe finalpedagesh pedagesh] <anchor 890 1330> mark @Anchor54__Anchor54;
+    pos base [tsadi qof tsadidagesh qofdagesh] <anchor 900 1330> mark @Anchor54__Anchor54;
+    pos base [resh reshwide reshdagesh] <anchor 840 1330> mark @Anchor54__Anchor54;
+    pos base [shin shinsindot shindageshsindot shindagesh] <anchor 1420 1330> mark @Anchor54__Anchor54;
+    pos base [vavvav vavyod] <anchor 830 1330> mark @Anchor54__Anchor54;
+    pos base [yodyod yodyod_patah] <anchor (wght=400:830 wght=700:900) 1330> mark @Anchor54__Anchor54;
+    pos base [lamedwide lameddagesh lamedholamdagesh lamedholam] <anchor 780 1330> mark @Anchor54__Anchor54;
+    pos base [shinshindot shindageshshindot] <anchor 1680 1330> mark @Anchor54__Anchor54;
+    pos base [betrafe kafrafe] <anchor (wght=400:850 wght=700:830) 1330> mark @Anchor54__Anchor54;
+    pos base perafe <anchor (wght=400:950 wght=700:900) 1330> mark @Anchor54__Anchor54;
+} MarkToBase53;
+
+markClass [uni0591 uni0596 uni059B uni05A2 uni05A3 uni05A4 uni05A5 uni05A7 uni05AA sheva segol] <anchor -240 30> @Anchor56__Anchor56;
+markClass [hatafsegol hatafqamats qubuts] <anchor (wght=400:-240 wght=700:-300) 30> @Anchor56__Anchor56;
+markClass hatafpatah <anchor (wght=400:-240 wght=700:-280) 30> @Anchor56__Anchor56;
+markClass [uni05B105BD uni05B205BD uni05B305BD] <anchor (wght=400:-240 wght=700:-260) 30> @Anchor56__Anchor56;
+markClass uni05A6 <anchor -340 30> @Anchor56__Anchor56;
+markClass [hiriq tsere patah qamats meteg] <anchor -240 0> @Anchor56__Anchor56;
+markClass qamatsqatan <anchor 0 0> @Anchor56__Anchor56;
+
+lookup MarkToBase55 {
+    lookupflag RightToLeft;
+    pos base [uni25CC het tet samekh shin tav tavwide shinshindot shinsindot shindageshshindot shindageshsindot hedagesh tetdagesh samekhdagesh shindagesh tavdagesh] <anchor 600 0> mark @Anchor56__Anchor56;
+    pos base [alef alefwide alefmapiq] <anchor (wght=400:600 wght=700:660) 0> mark @Anchor56__Anchor56;
+    pos base [finalmem mem finalmemwide memdagesh] <anchor (wght=400:600 wght=700:640) 0> mark @Anchor56__Anchor56;
+    pos base [bet finalnun betdagesh betrafe] <anchor 440 0> mark @Anchor56__Anchor56;
+    pos base [gimel gimeldagesh] <anchor 340 0> mark @Anchor56__Anchor56;
+    pos base [dalet tsadi vavvav vavyod yodyod daletwide daletdagesh tsadidagesh] <anchor 500 0> mark @Anchor56__Anchor56;
+    pos base [pe pedagesh perafe] <anchor (wght=400:500 wght=700:540) 0> mark @Anchor56__Anchor56;
+    pos base [he ayin hewide] <anchor 560 0> mark @Anchor56__Anchor56;
+    pos base [vav zayin yod vavdagesh zayindagesh vavholam] <anchor 200 0> mark @Anchor56__Anchor56;
+    pos base finalkafdagesh <anchor (wght=400:200 wght=700:220) 0> mark @Anchor56__Anchor56;
+    pos base finalkaf <anchor (wght=400:300 wght=700:220) 0> mark @Anchor56__Anchor56;
+    pos base [nun finalpe] <anchor 300 0> mark @Anchor56__Anchor56;
+    pos base yoddagesh <anchor (wght=400:300 wght=700:200) 0> mark @Anchor56__Anchor56;
+    pos base [kaf kafwide kafdagesh kafrafe] <anchor 400 0> mark @Anchor56__Anchor56;
+    pos base yodyod_patah <anchor (wght=400:400 wght=700:500) 0> mark @Anchor56__Anchor56;
+    pos base [lamed lamedwide lameddagesh finalpedagesh lamedholamdagesh lamedholam] <anchor 260 0> mark @Anchor56__Anchor56;
+    pos base [finalkafqamats finalkafsheva] <anchor (wght=400:260 wght=700:220) 0> mark @Anchor56__Anchor56;
+    pos base finaltsadi <anchor 420 0> mark @Anchor56__Anchor56;
+    pos base [qof qofdagesh] <anchor 460 0> mark @Anchor56__Anchor56;
+    pos base [resh reshwide] <anchor (wght=400:700 wght=700:600) 0> mark @Anchor56__Anchor56;
+    pos base reshdagesh <anchor 700 0> mark @Anchor56__Anchor56;
+    pos base [alefpatah alefqamats] <anchor 900 0> mark @Anchor56__Anchor56;
+    pos base nundagesh <anchor 280 0> mark @Anchor56__Anchor56;
+} MarkToBase55;
+
+markClass uni0592 <anchor 460 (wght=400:1350 wght=700:1320)> @Anchor58__Anchor58;
+markClass uni0593 <anchor 180 1350> @Anchor58__Anchor58;
+markClass uni0594 <anchor (wght=400:280 wght=700:320) (wght=400:1350 wght=700:1320)> @Anchor58__Anchor58;
+markClass uni0595 <anchor (wght=400:480 wght=700:520) (wght=400:1350 wght=700:1320)> @Anchor58__Anchor58;
+markClass [uni0597 uni05A8 uni05AB] <anchor 200 1350> @Anchor58__Anchor58;
+markClass [uni05A1 uni05AC] <anchor (wght=400:200 wght=700:220) (wght=400:1350 wght=700:1330)> @Anchor58__Anchor58;
+markClass uni0598 <anchor 300 (wght=400:1350 wght=700:1340)> @Anchor58__Anchor58;
+markClass uni059E <anchor (wght=400:300 wght=700:320) 1350> @Anchor58__Anchor58;
+markClass uni059C <anchor 360 1350> @Anchor58__Anchor58;
+markClass uni059F <anchor 500 1350> @Anchor58__Anchor58;
+markClass uni05AF <anchor (wght=400:200 wght=700:240) (wght=400:1410 wght=700:1400)> @Anchor58__Anchor58;
+
+lookup MarkToBase57 {
+    lookupflag RightToLeft;
+    pos base [uni25CC het tet finalmem mem tav finalmemwide tavwide tetdagesh memdagesh tavdagesh] <anchor 600 1330> mark @Anchor58__Anchor58;
+    pos base [alef alefwide alefpatah alefqamats alefmapiq] <anchor (wght=400:600 wght=700:660) 1330> mark @Anchor58__Anchor58;
+    pos base [bet betdagesh] <anchor 440 1330> mark @Anchor58__Anchor58;
+    pos base [gimel nun gimeldagesh nundagesh] <anchor 340 1330> mark @Anchor58__Anchor58;
+    pos base [dalet finalkaf kaf resh yodyod_patah daletwide kafwide reshwide daletdagesh finalkafdagesh kafdagesh reshdagesh finalkafqamats finalkafsheva] <anchor 460 1330> mark @Anchor58__Anchor58;
+    pos base [vavvav vavyod yodyod] <anchor (wght=400:460 wght=700:420) 1330> mark @Anchor58__Anchor58;
+    pos base [he samekh ayin finaltsadi qof hewide hedagesh samekhdagesh qofdagesh] <anchor 560 1330> mark @Anchor58__Anchor58;
+    pos base [vav vavdagesh] <anchor 220 1330> mark @Anchor58__Anchor58;
+    pos base [zayin zayindagesh] <anchor 320 1330> mark @Anchor58__Anchor58;
+    pos base [yod yoddagesh] <anchor 240 1330> mark @Anchor58__Anchor58;
+    pos base lamed <anchor (wght=400:660 wght=700:700) 1330> mark @Anchor58__Anchor58;
+    pos base [finalnun perafe] <anchor 260 1330> mark @Anchor58__Anchor58;
+    pos base [finalpe tsadi finalpedagesh tsadidagesh] <anchor 520 1330> mark @Anchor58__Anchor58;
+    pos base [pe pedagesh] <anchor (wght=400:520 wght=700:540) 1330> mark @Anchor58__Anchor58;
+    pos base [shin shinshindot shinsindot shindageshshindot shindageshsindot shindagesh] <anchor 760 1330> mark @Anchor58__Anchor58;
+    pos base [lamedwide lameddagesh lamedholamdagesh lamedholam] <anchor (wght=400:680 wght=700:700) 1330> mark @Anchor58__Anchor58;
+    pos base vavholam <anchor 100 1330> mark @Anchor58__Anchor58;
+    pos base [betrafe kafrafe] <anchor 200 1330> mark @Anchor58__Anchor58;
+} MarkToBase57;
+
+markClass [uni0591 uni05A3] <anchor 220 20> @Anchor60__Anchor60;
+markClass [uni0596 hiriq] <anchor 200 0> @Anchor60__Anchor60;
+markClass uni059B <anchor (wght=400:200 wght=700:180) (wght=400:20 wght=700:35)> @Anchor60__Anchor60;
+markClass uni05A2 <anchor (wght=400:260 wght=700:220) 20> @Anchor60__Anchor60;
+markClass [uni05A4 sheva] <anchor 200 30> @Anchor60__Anchor60;
+markClass uni05A5 <anchor 260 0> @Anchor60__Anchor60;
+markClass uni05A6 <anchor (wght=400:360 wght=700:280) 0> @Anchor60__Anchor60;
+markClass uni05A7 <anchor (wght=400:260 wght=700:240) 35> @Anchor60__Anchor60;
+markClass uni05AA <anchor (wght=400:280 wght=700:220) 20> @Anchor60__Anchor60;
+markClass hatafsegol <anchor (wght=400:340 wght=700:300) 30> @Anchor60__Anchor60;
+markClass [hatafpatah hatafqamats] <anchor (wght=400:320 wght=700:260) 30> @Anchor60__Anchor60;
+markClass [tsere patah qamats] <anchor (wght=400:300 wght=700:250) 0> @Anchor60__Anchor60;
+markClass meteg <anchor 300 0> @Anchor60__Anchor60;
+markClass segol <anchor (wght=400:300 wght=700:250) 30> @Anchor60__Anchor60;
+markClass qubuts <anchor 300 30> @Anchor60__Anchor60;
+markClass qamatsqatan <anchor (wght=400:540 wght=700:500) 0> @Anchor60__Anchor60;
+markClass uni05B105BD <anchor (wght=400:380 wght=700:410) 30> @Anchor60__Anchor60;
+markClass [uni05B205BD uni05B305BD] <anchor 380 30> @Anchor60__Anchor60;
+
+lookup MarkToBase59 {
+    lookupflag RightToLeft;
+    pos base [uni25CC het tet samekh shin tavwide shinshindot shinsindot shindageshshindot shindageshsindot alefmapiq tetdagesh samekhdagesh shindagesh] <anchor 600 0> mark @Anchor60__Anchor60;
+    pos base [alef alefwide] <anchor (wght=400:600 wght=700:660) 0> mark @Anchor60__Anchor60;
+    pos base [finalkafqamats finalkafsheva] <anchor (wght=400:600 wght=700:700) 0> mark @Anchor60__Anchor60;
+    pos base [bet betdagesh betrafe] <anchor 440 0> mark @Anchor60__Anchor60;
+    pos base [gimel gimeldagesh] <anchor 340 0> mark @Anchor60__Anchor60;
+    pos base [dalet daletwide daletdagesh finalkafdagesh] <anchor 680 0> mark @Anchor60__Anchor60;
+    pos base [he ayin hewide hedagesh] <anchor 560 0> mark @Anchor60__Anchor60;
+    pos base [vav zayin yod vavdagesh zayindagesh yoddagesh vavholam] <anchor 260 0> mark @Anchor60__Anchor60;
+    pos base finalkaf <anchor 580 0> mark @Anchor60__Anchor60;
+    pos base [kaf kafwide kafdagesh kafrafe] <anchor 400 0> mark @Anchor60__Anchor60;
+    pos base [lamed lamedwide lameddagesh lamedholamdagesh lamedholam] <anchor 360 0> mark @Anchor60__Anchor60;
+    pos base [finalmem tav finalmemwide tavdagesh] <anchor 640 0> mark @Anchor60__Anchor60;
+    pos base memdagesh <anchor (wght=400:640 wght=700:600) 0> mark @Anchor60__Anchor60;
+    pos base mem <anchor (wght=400:540 wght=700:600) 0> mark @Anchor60__Anchor60;
+    pos base vavvav <anchor 540 0> mark @Anchor60__Anchor60;
+    pos base [finalnun qof qofdagesh] <anchor 140 0> mark @Anchor60__Anchor60;
+    pos base [nun nundagesh] <anchor 280 0> mark @Anchor60__Anchor60;
+    pos base [finalpe resh reshwide finalpedagesh reshdagesh] <anchor 700 0> mark @Anchor60__Anchor60;
+    pos base [pe tsadi vavyod yodyod yodyod_patah pedagesh tsadidagesh perafe] <anchor 500 0> mark @Anchor60__Anchor60;
+    pos base finaltsadi <anchor 160 0> mark @Anchor60__Anchor60;
+    pos base [alefpatah alefqamats] <anchor 420 0> mark @Anchor60__Anchor60;
+} MarkToBase59;
+
+lookup SinglePositioning61 {
+    lookupflag RightToLeft;
+    ;
+    # Original source: 32 
+    pos [uni059A uni05AD] <(wght=400:320 wght=700:380) 0 0 0>;
+} SinglePositioning61;
+
+lookup SinglePositioning62 {
+    lookupflag RightToLeft;
+    ;
+    # Original source: 33 
+    pos uni0591 <(wght=400:-440 wght=700:-500) 0 0 0>;
+    pos uni0596 <(wght=400:-340 wght=700:-400) 0 0 0>;
+    pos uni05A3 <(wght=400:-400 wght=700:-420) 0 0 0>;
+    pos uni05A4 <(wght=400:-300 wght=700:-380) 0 0 0>;
+    pos uni05A5 <(wght=400:-340 wght=700:-380) 0 0 0>;
+    pos meteg <(wght=400:-260 wght=700:-300) 0 0 0>;
+} SinglePositioning62;
+
+lookup PairPositioning63 {
+    lookupflag RightToLeft;
+    ;
+    # Original source: 34 
+    pos uni05A4 <(wght=400:200 wght=700:260) 0 0 0> uni05A5 <(wght=400:-200 wght=700:-260) 0 0 0>;
+} PairPositioning63;

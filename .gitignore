@@ -1,0 +1,11 @@
+venv
+.DS_Store
+/scripts/__pycache__/
+
+/fonts/otc/
+/fonts/otf/
+/fonts/ttf/
+/fonts/ufo/
+/fonts/woff2/
+/Scrupulous-Screenplay-Specimen.png
+/Scrupulous-Screenplay-Sans-Specimen.png
